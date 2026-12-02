@@ -1,0 +1,42 @@
+Construir um sistema de biblioteca em java, executando no terminal
+
+Focar em OOP, modelagem, encapsulamento, herança e classes/métodos abstratos
+
+Requisitos funcionais:
+- Cadastrar Livro													Armazenar em List<Livro>
+- Alterar Livro (ID/ISBN)
+- Pesquisar Livro (título/autor/ISBN)
+- Excluir Livro
+- Listar Acervo														Disponíveis/Emprestados
+- Emprestar Livro													Não permitir novo, registrar situação
+- Devolver Livro
+- Sair
+
+Classes:
+	ItemBiblioteca - Abstrata
+		ID(Long)
+		Título(String)
+		Autor(String)
+		Ano(Int)
+	
+	Livro - extends ItemBiblioteca
+		ID(Long)
+		ISBN(String)
+		Título(String),
+		Autor(String)
+		Ano(Int)
+		Categoria(String)
+		
+		Métodos:
+			- getters/setters e validações (ano positivo, isbn não vazio)
+			- toString()
+			- calcularMulta (1,50 dia)
+
+		"0 - Cadastrar novo livro",
+		"1 - Alterar cadastro de um livro",
+		"2 - Pesquisar livros no acervo",
+		"3 - Excluir livro",
+		"4 - Listar acervo",
+		"5 - Emprestar livro",
+		"6 - Devolver livro",
+		"7 - Sair"
